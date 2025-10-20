@@ -1,0 +1,24 @@
+# 핵심 STT 및 화자분리
+whisperx
+pyannote.audio
+torch
+torchaudio
+
+# 오디오 처리
+ffmpeg-python
+librosa
+soundfile
+
+# 데이터 처리
+numpy
+pandas
+
+# 경량 화자분리
+resemblyzer
+scikit-learn
+
+# LLM 교정
+openai
+
+# 환경 설정
+python-dotenv
